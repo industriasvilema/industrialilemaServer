@@ -1,0 +1,94 @@
+{
+  "cliente": {
+    "nombre": "Andryck Cobus Jonge",
+    "ruc_cedula": "0999123456001",
+    "direccion": "San Vicente de Yanasana",
+    "direccion_instalacion": "San Vicente de Yanasana, 1 Cuadra mas abajo del Estadio",
+    "ciudad": "Riobamba",
+    "correo": "jonge.cobus@gmail.com",
+    "telefono": "0983504093"
+  },
+  "contrato": {
+    "codigo": "0000301",
+    "fecha_contrato": "25/07/2024",
+    "fecha_entrega": "12/08/2024",
+    "observacion": "Contrato para ventanas y cerrajería",
+    "area_aluminio": true,
+    "area_enrollables": true,
+    "area_torno": false,
+    "area_cerrajeria": true
+  },
+  "facturacion": {
+    "subtotal": 1472.75,
+    "iva": 176.73,
+    "total": 1649.48,
+    "abono": 500.0,
+    "saldo_pendiente": 1149.48
+  },
+  "pago": {
+    "banco": "Banco Pichincha",
+    "numero_cheque": "12345678"
+  },
+  "responsables": {
+    "operario": "Carlos Mendez",
+    "responsable_medicion": "Ana Rodriguez"
+  },
+  "productos": [
+    {
+      "cantidad": "2",
+      "codigo": "ALU-VEN-001",
+      "detalle": "Ventana corrediza de aluminio blanco 1.20x1.00m con vidrio 4mm",
+      "valor_unitario": "285.00",
+      "valor_total": "570.00"
+    },
+    {
+      "cantidad": "1",
+      "codigo": "VID-TEM-002",
+      "detalle": "Vidrio templado 6mm para puerta",
+      "valor_unitario": "155.50",
+      "valor_total": "155.50"
+    },
+    {
+      "cantidad": "3",
+      "codigo": "CER-CHA-003",
+      "detalle": "Chapa de seguridad Yale con 3 llaves",
+      "valor_unitario": "45.75",
+      "valor_total": "137.25"
+    },
+    {
+      "cantidad": "2",
+      "codigo": "ALU-PER-004",
+      "detalle": "Persiana enrollable de aluminio 1.50x1.20m",
+      "valor_unitario": "195.00",
+      "valor_total": "390.00"
+    },
+    {
+      "cantidad": "1",
+      "codigo": "INS-SER-005",
+      "detalle": "Servicio de instalación completa",
+      "valor_unitario": "220.00",
+      "valor_total": "220.00"
+    }
+  ],
+  "validacion": {
+    "advertencias": [
+      "RUC validado correctamente",
+      "Correo normalizado: jonge.cobus@gmail.com",
+      "Subtotal calculado automáticamente basado en productos",
+      "Diferencia detectada en IVA: extraído $140.0, calculado $176.73",
+      "Total calculado automáticamente (subtotal + IVA)",
+      "Saldo pendiente calculado automáticamente (total - abono)"
+    ],
+    "campos_faltantes": [
+      "producto16_cantidad",
+      "producto17_codigo"
+    ],
+    "valores_calculados": {
+      "subtotal_calculado": 1472.75,
+      "iva_calculado": 176.73,
+      "total_calculado": 1649.48,
+      "abono_valor": 500.0,
+      "saldo_pendiente_calculado": 1149.48
+    }
+  }
+}
