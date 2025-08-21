@@ -1,0 +1,29 @@
+# Archivos de credenciales sensibles
+credentials.json
+docai-key.json
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Archivos de configuración con secretos
+*-key.json
+*-credentials.json
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporal
+tmp/
+temp/
